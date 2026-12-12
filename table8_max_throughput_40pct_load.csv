@@ -1,0 +1,6 @@
+bus,mode,HC_MW,max_feed_kt,robust_feed_kt,export_GWh,avoided_co2_kt,share_of_regional_supply_pct
+6,pf1,1.5,41.2,24.9,11.3,6.41,7.9
+18,pf1,1.28,35.0,21.2,9.6,5.45,6.7
+18,0.9lag,0.89,24.4,14.7,6.7,3.79,4.7
+18,0.95lead,1.65,45.3,27.4,12.4,7.05,8.7
+33,pf1,1.55,42.4,25.6,11.6,6.6,8.2

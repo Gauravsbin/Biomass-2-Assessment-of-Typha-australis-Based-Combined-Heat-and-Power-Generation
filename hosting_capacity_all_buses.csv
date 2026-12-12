@@ -1,0 +1,385 @@
+bus,load_pct,mode,HC_VRF_MW,binding
+2,40,pf1,1.514,reverse flow
+2,40,0.9lag,1.514,reverse flow
+2,40,0.95lead,1.515,reverse flow
+3,40,pf1,1.509,reverse flow
+3,40,0.9lag,1.505,reverse flow
+3,40,0.95lead,1.512,reverse flow
+4,40,pf1,1.508,reverse flow
+4,40,0.9lag,1.504,reverse flow
+4,40,0.95lead,1.514,reverse flow
+5,40,pf1,1.506,reverse flow
+5,40,0.9lag,1.501,reverse flow
+5,40,0.95lead,1.515,reverse flow
+6,40,pf1,1.505,reverse flow
+6,40,0.9lag,1.498,reverse flow
+6,40,0.95lead,1.517,reverse flow
+7,40,pf1,1.506,reverse flow
+7,40,0.9lag,1.5,reverse flow
+7,40,0.95lead,1.52,reverse flow
+8,40,pf1,1.511,reverse flow
+8,40,0.9lag,1.506,reverse flow
+8,40,0.95lead,1.527,reverse flow
+9,40,pf1,1.521,reverse flow
+9,40,0.9lag,1.517,reverse flow
+9,40,0.95lead,1.539,reverse flow
+10,40,pf1,1.531,reverse flow
+10,40,0.9lag,1.53,reverse flow
+10,40,0.95lead,1.554,reverse flow
+11,40,pf1,1.533,reverse flow
+11,40,0.9lag,1.531,reverse flow
+11,40,0.95lead,1.556,reverse flow
+12,40,pf1,1.537,reverse flow
+12,40,0.9lag,1.536,reverse flow
+12,40,0.95lead,1.561,reverse flow
+13,40,pf1,1.553,reverse flow
+13,40,0.9lag,1.379,voltage
+13,40,0.95lead,1.583,reverse flow
+14,40,pf1,1.559,reverse flow
+14,40,0.9lag,1.277,voltage
+14,40,0.95lead,1.592,reverse flow
+15,40,pf1,1.566,reverse flow
+15,40,0.9lag,1.19,voltage
+15,40,0.95lead,1.602,reverse flow
+16,40,pf1,1.536,voltage
+16,40,0.9lag,1.1,voltage
+16,40,0.95lead,1.615,reverse flow
+17,40,pf1,1.365,voltage
+17,40,0.9lag,0.95,voltage
+17,40,0.95lead,1.639,reverse flow
+18,40,pf1,1.279,voltage
+18,40,0.9lag,0.89,voltage
+18,40,0.95lead,1.654,reverse flow
+19,40,pf1,1.516,reverse flow
+19,40,0.9lag,1.516,reverse flow
+19,40,0.95lead,1.516,reverse flow
+20,40,pf1,1.534,reverse flow
+20,40,0.9lag,1.538,reverse flow
+20,40,0.95lead,1.538,reverse flow
+21,40,pf1,1.539,reverse flow
+21,40,0.9lag,1.544,reverse flow
+21,40,0.95lead,1.544,reverse flow
+22,40,pf1,1.549,reverse flow
+22,40,0.9lag,1.556,reverse flow
+22,40,0.95lead,1.556,reverse flow
+23,40,pf1,1.511,reverse flow
+23,40,0.9lag,1.51,reverse flow
+23,40,0.95lead,1.517,reverse flow
+24,40,pf1,1.519,reverse flow
+24,40,0.9lag,1.519,reverse flow
+24,40,0.95lead,1.527,reverse flow
+25,40,pf1,1.528,reverse flow
+25,40,0.9lag,1.53,reverse flow
+25,40,0.95lead,1.539,reverse flow
+26,40,pf1,1.506,reverse flow
+26,40,0.9lag,1.5,reverse flow
+26,40,0.95lead,1.52,reverse flow
+27,40,pf1,1.509,reverse flow
+27,40,0.9lag,1.501,reverse flow
+27,40,0.95lead,1.523,reverse flow
+28,40,pf1,1.517,reverse flow
+28,40,0.9lag,1.51,reverse flow
+28,40,0.95lead,1.537,reverse flow
+29,40,pf1,1.525,reverse flow
+29,40,0.9lag,1.516,reverse flow
+29,40,0.95lead,1.548,reverse flow
+30,40,pf1,1.53,reverse flow
+30,40,0.9lag,1.521,reverse flow
+30,40,0.95lead,1.555,reverse flow
+31,40,pf1,1.541,reverse flow
+31,40,0.9lag,1.534,reverse flow
+31,40,0.95lead,1.571,reverse flow
+32,40,pf1,1.544,reverse flow
+32,40,0.9lag,1.538,reverse flow
+32,40,0.95lead,1.576,reverse flow
+33,40,pf1,1.549,reverse flow
+33,40,0.9lag,1.465,voltage
+33,40,0.95lead,1.582,reverse flow
+2,60,pf1,2.294,reverse flow
+2,60,0.9lag,2.292,reverse flow
+2,60,0.95lead,2.295,reverse flow
+3,60,pf1,2.28,reverse flow
+3,60,0.9lag,2.274,reverse flow
+3,60,0.95lead,2.29,reverse flow
+4,60,pf1,2.278,reverse flow
+4,60,0.9lag,2.269,reverse flow
+4,60,0.95lead,2.292,reverse flow
+5,60,pf1,2.275,reverse flow
+5,60,0.9lag,2.266,reverse flow
+5,60,0.95lead,2.295,reverse flow
+6,60,pf1,2.273,reverse flow
+6,60,0.9lag,2.257,reverse flow
+6,60,0.95lead,2.302,reverse flow
+7,60,pf1,2.275,reverse flow
+7,60,0.9lag,2.261,reverse flow
+7,60,0.95lead,2.307,reverse flow
+8,60,pf1,2.288,reverse flow
+8,60,0.9lag,2.275,reverse flow
+8,60,0.95lead,2.325,reverse flow
+9,60,pf1,2.31,reverse flow
+9,60,0.9lag,2.3,reverse flow
+9,60,0.95lead,2.356,reverse flow
+10,60,pf1,2.333,reverse flow
+10,60,0.9lag,2.158,voltage
+10,60,0.95lead,2.389,reverse flow
+11,60,pf1,2.336,reverse flow
+11,60,0.9lag,2.1,voltage
+11,60,0.95lead,2.395,reverse flow
+12,60,pf1,2.346,reverse flow
+12,60,0.9lag,1.998,voltage
+12,60,0.95lead,2.407,reverse flow
+13,60,pf1,2.245,voltage
+13,60,0.9lag,1.636,voltage
+13,60,0.95lead,2.462,reverse flow
+14,60,pf1,2.12,voltage
+14,60,0.9lag,1.519,voltage
+14,60,0.95lead,2.485,reverse flow
+15,60,pf1,1.989,voltage
+15,60,0.9lag,1.417,voltage
+15,60,0.95lead,2.511,reverse flow
+16,60,pf1,1.841,voltage
+16,60,0.9lag,1.313,voltage
+16,60,0.95lead,2.545,reverse flow
+17,60,pf1,1.642,voltage
+17,60,0.9lag,1.136,voltage
+17,60,0.95lead,2.55,voltage
+18,60,pf1,1.541,voltage
+18,60,0.9lag,1.067,voltage
+18,60,0.95lead,2.389,voltage
+19,60,pf1,2.299,reverse flow
+19,60,0.9lag,2.299,reverse flow
+19,60,0.95lead,2.301,reverse flow
+20,60,pf1,2.341,reverse flow
+20,60,0.9lag,2.35,reverse flow
+20,60,0.95lead,2.351,reverse flow
+21,60,pf1,2.354,reverse flow
+21,60,0.9lag,2.365,reverse flow
+21,60,0.95lead,2.366,reverse flow
+22,60,pf1,2.375,reverse flow
+22,60,0.9lag,2.144,voltage
+22,60,0.95lead,2.393,reverse flow
+23,60,pf1,2.289,reverse flow
+23,60,0.9lag,2.284,reverse flow
+23,60,0.95lead,2.301,reverse flow
+24,60,pf1,2.305,reverse flow
+24,60,0.9lag,2.303,reverse flow
+24,60,0.95lead,2.323,reverse flow
+25,60,pf1,2.328,reverse flow
+25,60,0.9lag,2.33,reverse flow
+25,60,0.95lead,2.352,reverse flow
+26,60,pf1,2.275,reverse flow
+26,60,0.9lag,2.261,reverse flow
+26,60,0.95lead,2.308,reverse flow
+27,60,pf1,2.28,reverse flow
+27,60,0.9lag,2.266,reverse flow
+27,60,0.95lead,2.316,reverse flow
+28,60,pf1,2.301,reverse flow
+28,60,0.9lag,2.284,reverse flow
+28,60,0.95lead,2.349,reverse flow
+29,60,pf1,2.317,reverse flow
+29,60,0.9lag,2.299,reverse flow
+29,60,0.95lead,2.375,reverse flow
+30,60,pf1,2.328,reverse flow
+30,60,0.9lag,2.31,reverse flow
+30,60,0.95lead,2.394,reverse flow
+31,60,pf1,2.355,reverse flow
+31,60,0.9lag,1.958,voltage
+31,60,0.95lead,2.432,reverse flow
+32,60,pf1,2.363,reverse flow
+32,60,0.9lag,1.86,voltage
+32,60,0.95lead,2.445,reverse flow
+33,60,pf1,2.375,reverse flow
+33,60,0.9lag,1.746,voltage
+33,60,0.95lead,2.462,reverse flow
+2,80,pf1,3.091,reverse flow
+2,80,0.9lag,3.09,reverse flow
+2,80,0.95lead,3.094,reverse flow
+3,80,pf1,3.066,reverse flow
+3,80,0.9lag,3.055,reverse flow
+3,80,0.95lead,3.085,reverse flow
+4,80,pf1,3.062,reverse flow
+4,80,0.9lag,3.046,reverse flow
+4,80,0.95lead,3.087,reverse flow
+5,80,pf1,3.057,reverse flow
+5,80,0.9lag,3.037,reverse flow
+5,80,0.95lead,3.092,reverse flow
+6,80,pf1,3.051,reverse flow
+6,80,0.9lag,3.024,reverse flow
+6,80,0.95lead,3.105,reverse flow
+7,80,pf1,3.055,reverse flow
+7,80,0.9lag,3.029,reverse flow
+7,80,0.95lead,3.115,reverse flow
+8,80,pf1,3.077,reverse flow
+8,80,0.9lag,3.054,reverse flow
+8,80,0.95lead,3.149,reverse flow
+9,80,pf1,3.118,reverse flow
+9,80,0.9lag,2.976,voltage
+9,80,0.95lead,3.207,reverse flow
+10,80,pf1,3.16,reverse flow
+10,80,0.9lag,2.478,voltage
+10,80,0.95lead,3.271,reverse flow
+11,80,pf1,3.168,reverse flow
+11,80,0.9lag,2.413,voltage
+11,80,0.95lead,3.284,reverse flow
+12,80,pf1,3.136,voltage
+12,80,0.9lag,2.3,voltage
+12,80,0.95lead,3.308,reverse flow
+13,80,pf1,2.609,voltage
+13,80,0.9lag,1.895,voltage
+13,80,0.95lead,3.418,reverse flow
+14,80,pf1,2.471,voltage
+14,80,0.9lag,1.763,voltage
+14,80,0.95lead,3.467,reverse flow
+15,80,pf1,2.321,voltage
+15,80,0.9lag,1.648,voltage
+15,80,0.95lead,3.461,voltage
+16,80,pf1,2.152,voltage
+16,80,0.9lag,1.528,voltage
+16,80,0.95lead,3.208,voltage
+17,80,pf1,1.926,voltage
+17,80,0.9lag,1.327,voltage
+17,80,0.95lead,3.091,voltage
+18,80,pf1,1.809,voltage
+18,80,0.9lag,1.246,voltage
+18,80,0.95lead,2.899,voltage
+19,80,pf1,3.099,reverse flow
+19,80,0.9lag,3.099,reverse flow
+19,80,0.95lead,3.103,reverse flow
+20,80,pf1,3.176,reverse flow
+20,80,0.9lag,3.193,reverse flow
+20,80,0.95lead,3.196,reverse flow
+21,80,pf1,3.199,reverse flow
+21,80,0.9lag,2.991,voltage
+21,80,0.95lead,3.224,reverse flow
+22,80,pf1,3.24,reverse flow
+22,80,0.9lag,2.208,voltage
+22,80,0.95lead,3.275,reverse flow
+23,80,pf1,3.081,reverse flow
+23,80,0.9lag,3.071,reverse flow
+23,80,0.95lead,3.103,reverse flow
+24,80,pf1,3.11,reverse flow
+24,80,0.9lag,3.108,reverse flow
+24,80,0.95lead,3.146,reverse flow
+25,80,pf1,3.153,reverse flow
+25,80,0.9lag,3.157,reverse flow
+25,80,0.95lead,3.199,reverse flow
+26,80,pf1,3.057,reverse flow
+26,80,0.9lag,3.029,reverse flow
+26,80,0.95lead,3.116,reverse flow
+27,80,pf1,3.065,reverse flow
+27,80,0.9lag,3.037,reverse flow
+27,80,0.95lead,3.131,reverse flow
+28,80,pf1,3.102,reverse flow
+28,80,0.9lag,3.07,reverse flow
+28,80,0.95lead,3.193,reverse flow
+29,80,pf1,3.132,reverse flow
+29,80,0.9lag,2.883,voltage
+29,80,0.95lead,3.247,reverse flow
+30,80,pf1,3.153,reverse flow
+30,80,0.9lag,2.676,voltage
+30,80,0.95lead,3.281,reverse flow
+31,80,pf1,3.201,reverse flow
+31,80,0.9lag,2.272,voltage
+31,80,0.95lead,3.358,reverse flow
+32,80,pf1,3.074,voltage
+32,80,0.9lag,2.161,voltage
+32,80,0.95lead,3.386,reverse flow
+33,80,pf1,2.939,voltage
+33,80,0.9lag,2.03,voltage
+33,80,0.95lead,3.423,reverse flow
+2,100,pf1,3.907,reverse flow
+2,100,0.9lag,3.904,reverse flow
+2,100,0.95lead,3.912,reverse flow
+3,100,pf1,3.867,reverse flow
+3,100,0.9lag,3.849,reverse flow
+3,100,0.95lead,3.895,reverse flow
+4,100,pf1,3.857,reverse flow
+4,100,0.9lag,3.832,reverse flow
+4,100,0.95lead,3.9,reverse flow
+5,100,pf1,3.85,reverse flow
+5,100,0.9lag,3.82,reverse flow
+5,100,0.95lead,3.907,reverse flow
+6,100,pf1,3.839,reverse flow
+6,100,0.9lag,3.796,reverse flow
+6,100,0.95lead,3.929,reverse flow
+7,100,pf1,3.848,reverse flow
+7,100,0.9lag,3.804,reverse flow
+7,100,0.95lead,3.945,reverse flow
+8,100,pf1,3.883,reverse flow
+8,100,0.9lag,3.844,reverse flow
+8,100,0.95lead,4.001,reverse flow
+9,100,pf1,3.947,reverse flow
+9,100,0.9lag,3.348,voltage
+9,100,0.95lead,4.099,reverse flow
+10,100,pf1,3.895,voltage
+10,100,0.9lag,2.802,voltage
+10,100,0.95lead,4.21,reverse flow
+11,100,pf1,3.774,voltage
+11,100,0.9lag,2.731,voltage
+11,100,0.95lead,4.231,reverse flow
+12,100,pf1,3.564,voltage
+12,100,0.9lag,2.605,voltage
+12,100,0.95lead,4.272,reverse flow
+13,100,pf1,2.979,voltage
+13,100,0.9lag,2.156,voltage
+13,100,0.95lead,4.323,voltage
+14,100,pf1,2.828,voltage
+14,100,0.9lag,2.008,voltage
+14,100,0.95lead,4.271,voltage
+15,100,pf1,2.66,voltage
+15,100,0.9lag,1.88,voltage
+15,100,0.95lead,4.066,voltage
+16,100,pf1,2.469,voltage
+16,100,0.9lag,1.747,voltage
+16,100,0.95lead,3.777,voltage
+17,100,pf1,2.219,voltage
+17,100,0.9lag,1.519,voltage
+17,100,0.95lead,3.713,voltage
+18,100,pf1,2.085,voltage
+18,100,0.9lag,1.428,voltage
+18,100,0.95lead,3.489,voltage
+19,100,pf1,3.92,reverse flow
+19,100,0.9lag,3.92,reverse flow
+19,100,0.95lead,3.927,reverse flow
+20,100,pf1,4.044,reverse flow
+20,100,0.9lag,3.81,voltage
+20,100,0.95lead,4.077,reverse flow
+21,100,pf1,4.081,reverse flow
+21,100,0.9lag,3.073,voltage
+21,100,0.95lead,4.122,reverse flow
+22,100,pf1,3.506,voltage
+22,100,0.9lag,2.273,voltage
+22,100,0.95lead,4.208,reverse flow
+23,100,pf1,3.889,reverse flow
+23,100,0.9lag,3.875,reverse flow
+23,100,0.95lead,3.927,reverse flow
+24,100,pf1,3.938,reverse flow
+24,100,0.9lag,3.932,reverse flow
+24,100,0.95lead,3.995,reverse flow
+25,100,pf1,4.005,reverse flow
+25,100,0.9lag,3.506,voltage
+25,100,0.95lead,4.084,reverse flow
+26,100,pf1,3.849,reverse flow
+26,100,0.9lag,3.805,reverse flow
+26,100,0.95lead,3.947,reverse flow
+27,100,pf1,3.864,reverse flow
+27,100,0.9lag,3.817,reverse flow
+27,100,0.95lead,3.971,reverse flow
+28,100,pf1,3.922,reverse flow
+28,100,0.9lag,3.77,voltage
+28,100,0.95lead,4.076,reverse flow
+29,100,pf1,3.971,reverse flow
+29,100,0.9lag,3.265,voltage
+29,100,0.95lead,4.167,reverse flow
+30,100,pf1,4.004,reverse flow
+30,100,0.9lag,3.037,voltage
+30,100,0.95lead,4.229,reverse flow
+31,100,pf1,3.673,voltage
+31,100,0.9lag,2.588,voltage
+31,100,0.95lead,4.366,reverse flow
+32,100,pf1,3.527,voltage
+32,100,0.9lag,2.463,voltage
+32,100,0.95lead,4.42,reverse flow
+33,100,pf1,3.378,voltage
+33,100,0.9lag,2.317,voltage
+33,100,0.95lead,4.493,reverse flow

@@ -1,0 +1,5 @@
+metric,low,high,unit
+literature_model_yield_overprediction,6,17,points
+literature_model_hhv_overprediction,3.2,3.4,MJ/kg
+yield_rmse_after_one_condition_offset,3.6,5.0,points
+hhv_rmse_after_one_condition_offset,0.9,1.7,MJ/kg

@@ -1,0 +1,10 @@
+metric,value,unit,n_runs
+chlorine_min,0.22,wt %,29
+chlorine_max,1.60,wt %,29
+chlorine_median,0.60,wt %,29
+sulphur_min,0.08,wt %,29
+sulphur_max,0.20,wt %,29
+alkali_index_median,0.29,kg/GJ,29
+runs_above_fouling_threshold_0.17,25,runs,29
+alkali_index_median_excl_suspect_rows,0.38,kg/GJ,16
+runs_above_threshold_excl_suspect_rows,14,runs,16

@@ -1,0 +1,9 @@
+metric,value,unit,n_runs
+carbon_closure_median,97,% of feed C,24
+carbon_closure_iqr_low,94,% of feed C,24
+carbon_closure_iqr_high,100,% of feed C,24
+carbon_to_hydrochar_median,66,% of feed C,24
+carbon_to_process_water_median,30,% of feed C,24
+carbon_to_gas_median,1,% of feed C,24
+carbon_to_hydrochar_B4A-08,71,% of feed C,1
+carbon_to_process_water_B4A-08,101,kg C per t dry feed,1

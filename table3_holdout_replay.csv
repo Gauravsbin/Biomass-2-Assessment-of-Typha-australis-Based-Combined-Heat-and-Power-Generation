@@ -1,0 +1,4 @@
+target,unit,coverage_all_pct,coverage_locked_pct,rmse,mae_over_replicate_sd
+yield,%,89,89,2.54,1.6
+hhv,MJ/kg,77,75,1.76,5.5
+retained_energy,MJ/kg,74,77,0.97,2.5

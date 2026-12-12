@@ -1,0 +1,21 @@
+parameter,symbol,reference,low,high,unit,source
+heat_recovery_effectiveness,eps_HR,0.65,0.50,0.75,-,"[14]; limit near 220 C [15]"
+heat_loss_fraction,f_loss,0.25,0.10,0.40,-,"[14]"
+moisture_after_dewatering,m_dw,0.50,0.40,0.60,-,"0.50 [14]; 0.40 [15]"
+dryer_heat_per_kg_water,q_evap,3.0,2.2,4.0,MJ/kg,"[15]"
+htc_electricity_per_t_hydrochar,e_HC,160,100,300,kWh/t HC,"[14]"
+slurry_pump_share,s,0.30,0.10,0.45,-,"[14]"
+net_electrical_efficiency,eta_el,0.15,0.10,0.20,-,"[40], [15], [41]"
+recoverable_heat_efficiency,eta_h,0.55,0.45,0.65,-,"[15], [41]"
+usable_heat_share,u_h,0.60,0.30,0.90,-,"[15]"
+auxiliary_boiler_efficiency,eta_aux,0.80,0.70,0.88,-,"[41]"
+feed_hhv,HHV_F,17.0,16.2,17.7,MJ/kg,"[39], [29]"
+cp_water,cp_w,4.3,4.3,4.3,kJ/kg/K,fixed
+cp_biomass,cp_b,1.5,1.5,1.5,kJ/kg/K,fixed
+ambient_temperature,T0,25,25,25,C,fixed
+final_moisture,m_f,0.10,0.10,0.10,-,fixed
+operating_hours,tau_op,7500,7500,7500,h/yr,fixed
+reference_water_ratio,w_ref,5.2632,5.2632,5.2632,kg/kg,"1/0.19 [14]"
+max_total_chp_efficiency,eta_tot_max,0.80,0.80,0.80,-,"cap on eta_el+eta_h"
+grid_emission_factor,EF,568,568,568,g CO2/kWh,"IFI combined margin, Senegal [46]"
+regional_supply,S,520000,520000,520000,t dry/yr,"[7]"

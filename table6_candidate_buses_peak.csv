@@ -1,0 +1,4 @@
+bus,pf1,0.9lag,0.95lead,binding_pf1,loss_neutral_MW
+6,3.839,3.796,3.929,reverse flow,5.346
+18,2.085,1.428,3.489,voltage,1.808
+33,3.378,2.317,4.493,voltage,2.589

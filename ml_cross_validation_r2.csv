@@ -1,0 +1,8 @@
+target,validation_scheme,r2_best_model,n_rows,note
+yield,random_5fold,0.86,472,literature rows excluding Typha
+yield,feedstock_held_out_5fold,0.17,472,
+yield,publication_held_out_5fold,0.04,472,
+hhv_estimated,random_5fold,0.95,472,HHV from Channiwala-Parikh correlation
+hhv_estimated,feedstock_held_out_5fold,0.58,472,
+hhv_estimated,publication_held_out_5fold,0.55,472,
+yield,independent_external_set,0.10,385,20 publications

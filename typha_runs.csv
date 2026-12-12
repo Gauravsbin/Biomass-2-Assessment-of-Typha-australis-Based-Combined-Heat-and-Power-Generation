@@ -1,0 +1,4 @@
+run_id,temperature_C,time_h,loading_pct,stirring_rpm,yield_pct,hhv_hc_MJkg,h_hc_pct,h_source
+B4A-21,180,8,5.5,,60.99,21.2,5.82,back-calculated from Table IV net export - replace with measured CHNS
+B4A-03,198,6,7.75,,57.99,22.4,5.53,back-calculated from Table IV net export - replace with measured CHNS
+B4A-08,215,8,10,,47.00,26.0,5.43,back-calculated from Table IV net export - replace with measured CHNS

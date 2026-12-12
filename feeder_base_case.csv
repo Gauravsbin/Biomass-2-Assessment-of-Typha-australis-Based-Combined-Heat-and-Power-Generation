@@ -1,0 +1,2 @@
+load_level,losses_kW,vmin_pu,vmin_bus,buses_below_0p95
+1.0,202.68,0.9131,18,21
